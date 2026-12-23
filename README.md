@@ -118,6 +118,7 @@ The notebook combines these files to prepare movie tags and the saved recommenda
 Movie_Recommender_Systems_Project/
 ├── app.py
 ├── Movie_Recommender_system.ipynb
+├── requirements.txt
 ├── data/
 │   ├── model/
 │   │   ├── movie_dict.pkl
@@ -143,7 +144,7 @@ cd Movie_recommender_systems
 py -3.12 -m venv .venv312
 .\.venv312\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-python -m pip install streamlit pandas requests numpy scikit-learn nltk
+python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
