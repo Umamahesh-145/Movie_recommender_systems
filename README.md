@@ -15,7 +15,7 @@ CineMatch is a movie recommendation project built with Python. It uses movie des
 - [Run the project locally](#run-the-project-locally)
 - [Configure the TMDB API key](#configure-the-tmdb-api-key)
 - [Limitations and possible improvements](#limitations-and-possible-improvements)
-- [Resume-ready summary](#resume-ready-summary)
+- [Summary](#summary)
 
 ## Project goal
 
@@ -135,11 +135,11 @@ Movie_Recommender_Systems_Project/
 
 ## Run the project locally
 
-The commands below use PowerShell on Windows and Python 3.12. Replace the GitHub placeholders with your repository details.
+The commands below use PowerShell on Windows and Python 3.12.
 
 ```powershell
-git clone https://github.com/<YOUR_USERNAME>/<YOUR_REPOSITORY>.git
-cd <YOUR_REPOSITORY>
+git clone https://github.com/Umamahesh-145/Movie_recommender_systems.git
+cd Movie_recommender_systems
 py -3.12 -m venv .venv312
 .\.venv312\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -173,7 +173,7 @@ Poster information and images are retrieved from TMDB. This product uses the TMD
 - Poster retrieval requires a valid TMDB API key and network access.
 - Possible next steps include evaluating recommendation quality, adding user feedback, caching poster requests, and showing more movie details.
 
-## Resume-ready summary
+## Summary
 
 **CineMatch — Content-Based Movie Recommendation System**
 
