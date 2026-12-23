@@ -1,0 +1,11 @@
+.venv/
+.venv312/
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.env
+.streamlit/secrets.toml
